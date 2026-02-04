@@ -1,0 +1,51 @@
+# ---------- Python ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# ---------- Virtual env ----------
+.venv/
+venv/
+env/
+
+# ---------- OpenCV / DL models ----------
+*.onnx
+*.pb
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.weights
+
+# ---------- DeepFace weights ----------
+.deepface/
+~/.deepface/
+
+# ---------- FAISS database ----------
+db/
+*.index
+*.pkl
+
+# ---------- Photo datasets ----------
+hse_faces_miem/
+data/
+images/
+dataset/
+photos/
+staff_photos/
+
+# ---------- Temporary / uploads ----------
+*_tmp.jpg
+uploads/
+tmp/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- Logs ----------
+*.log
